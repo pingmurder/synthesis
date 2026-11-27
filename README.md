@@ -43,4 +43,4 @@ Built November 2026. The timeline, feature rollups, live-activity view, and shad
 ## Author
 
 Brian Guy, AI Solutions Architect, Solutions Prodigy (Montgomery, Texas).
-More: [veritymcp.tech](https://veritymcp.tech) · [Anvil, an RL/reward-training toolset](https://github.com/pingmurder/anvil) · [research corpus](https://research.bash.tools) · [@AIArch242](https://x.com/AIArch242)
+More: [veritymcp.tech](https://veritymcp.tech) · [Anvil, an RL/reward-training toolset](https://github.com/pingmurder/anvil) · [@AIArch242](https://x.com/AIArch242)
